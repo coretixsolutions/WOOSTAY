@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@source not "../../.agents";
+
+:root {
+  /* WOOSTAY brand tokens */
+  --color-ivory: #f5f1e8;
+  --color-ivory-2: #efe9dd;
+  --color-stone: #d9d2c5;
+  --color-stone-2: #b8b0a2;
+  --color-charcoal: #1c1f1b;
+  --color-forest: #1f3a2e;
+  --color-forest-2: #2d5340;
+  --color-midnight: #0e1a2b;
+  --color-midnight-2: #1a2a44;
+  --color-champagne: #c9a96e;
+  --color-champagne-2: #b8924f;
+  --color-gold-soft: #e6d5a8;
+
+  --background: var(--color-ivory);
+  --foreground: var(--color-charcoal);
+  --muted: #6b6560;
+  --accent: var(--color-champagne);
+  --surface: #ffffff;
+  --surface-2: var(--color-ivory-2);
+  --border: #e2dccf;
+  --ring: var(--color-champagne);
+
+  --font-sans: var(--font-geist-sans);
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-ivory: var(--color-ivory);
+  --color-stone: var(--color-stone);
+  --color-charcoal: var(--color-charcoal);
+  --color-forest: var(--color-forest);
+  --color-midnight: var(--color-midnight);
+  --color-champagne: var(--color-champagne);
+  --color-gold-soft: var(--color-gold-soft);
+
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-champagne);
+  outline-offset: 2px;
+}
+
+.container-woostay {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+@media (min-width: 768px) {
+  .container-woostay {
+    padding-inline: 2rem;
+  }
+}
+@media (min-width: 1280px) {
+  .container-woostay {
+    padding-inline: 3rem;
+  }
+}

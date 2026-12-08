@@ -1,0 +1,3078 @@
+{
+  "skills": {
+    "21st-ai": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "2d90844c998c9886146456867e94745e2f8e7550e41f491f439bd45c2773442b",
+      "skillPath": "skills/21st-ai/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-cli-use": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "fb952c5b23baf451a9c761975749182e6c61aa536db2a6e16eb4d216b7f21785",
+      "skillPath": "skills/21st-cli-use/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-design-sync": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "772994f730253487a53347053a0a67a0ab88db333515497deec588e654add733",
+      "skillPath": "skills/21st-design-sync/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-registry": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "d9cb09e9e598fe7be7700b3e7c5fccadd67c3f36a1cdfdb75b819c4c12468010",
+      "skillPath": "skills/21st-registry/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ui-build": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "7aa40652b310b802ab3aaa6db88bb445849c6cc40285a119c9ed1e121ffbba54",
+      "skillPath": "skills/21st-ui-build/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ui-explore": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "e7694b0a4adedd3a27c7b8cd9398ea73e8c983d0728251e568afe62e35babbc6",
+      "skillPath": "skills/21st-ui-explore/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "21st-ui-review": {
+      "commit": "15c7436c41dc88c54094f1be93ce53bda456b114",
+      "computedHash": "550350ee3e4f1e59299632e9a1a785839ec22077064a1e0e4774ab185815eda0",
+      "skillPath": "skills/21st-ui-review/SKILL.md",
+      "source": "21st-dev/skill",
+      "sourceType": "github"
+    },
+    "3d-cloth-material": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "116006a6a6ff85276b1297c133ec62d150588b13a30e409bef5ae43eac81bf21",
+      "skillPath": "agent-skills/3d/3d-cloth-material/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-construction-sequence": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "512bb8bbaece49a49814003b236fa8cc5001cfe9a380c7b4f8fd951f5ce358f0",
+      "skillPath": "agent-skills/3d/3d-construction-sequence/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-falling-leaves": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ef63122240d9adf46ee5e959df610c35aa6f1679b937ec5bc9f7baea3894c2d1",
+      "skillPath": "agent-skills/3d/3d-falling-leaves/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-feature-objects": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "307387156caf7301133fb06464b68edfbd3ad3f338b8e78ac947312a41a80c98",
+      "skillPath": "agent-skills/3d/3d-feature-objects/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-four-seasons": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7bbd0997c672a883bebb21a1bf2100cca3a411a2bf8434e8cd173ffcde469107",
+      "skillPath": "agent-skills/3d/3d-four-seasons/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-harbour-water": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9e4c4dfd639c2f834b4fac455591df352b4a9e032e2ebf8d61be74b813875c1d",
+      "skillPath": "agent-skills/3d/3d-harbour-water/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-high-poly-models": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "505721ab1062926528715f380ae2a2501173bf6c447b25af5c8830bb7615f7be",
+      "skillPath": "agent-skills/3d/3d-high-poly-models/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-high-resolution-textures": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "678350e5031eae11e29b4a51063b46cdc91b6a83826dcbc9abe66904209dcff7",
+      "skillPath": "agent-skills/3d/3d-high-resolution-textures/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-kasumidera-ultra-realism": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9c0f410819c5465e15bc01f94a52b080940e095c5f5c1a2ae392e54a0c50f0c6",
+      "skillPath": "agent-skills/3d/3d-kasumidera-ultra-realism/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-modular-buildings": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "0599e2735c6e75d83e1b0211e48b33c4e3763b4d225d99add3feda3151b0e35c",
+      "skillPath": "agent-skills/3d/3d-modular-buildings/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-orbit-inspect-demo": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a98031a608d550ecc40b19a9df79e839c2b9d3a898a49c09c73c917598de5c10",
+      "skillPath": "agent-skills/3d/3d-orbit-inspect-demo/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-paper-material": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "2a2672a904e87a85aa2c4998f8555e52b1d0fe7ba2115dec83311db3b240559d",
+      "skillPath": "agent-skills/3d/3d-paper-material/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-retina-resolution": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9f794cc55b21f5fc26f55354a8fc7340166c2a3167a094a0e9232de45484f241",
+      "skillPath": "agent-skills/3d/3d-retina-resolution/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-sky-background": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4766a4570108bae4985513ca837d45bbcab1feb7a78b405db2f0b1355813cc4a",
+      "skillPath": "agent-skills/3d/3d-sky-background/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-sky-rays": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4ca173cb2c8e1f14c2ed4860494c92c70788731edc4eefc83a793679dbaa26b4",
+      "skillPath": "agent-skills/3d/3d-sky-rays/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-survey-scan": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ba9c8296d2b79f285a7aba98571dcc2889216042e4d240bdcc79e30bbaf7d35b",
+      "skillPath": "agent-skills/3d/3d-survey-scan/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-ultra-realistic-water": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "04b17167ceb42b1c632e3af467bcd319dd31fa825ec3ef867209a9d48b82d627",
+      "skillPath": "agent-skills/3d/3d-ultra-realistic-water/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-underwater-god-rays": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "21da44946fe4c7703fcd4ffe0c2246bca905e1fa52ccf11ed70c197f7fa029d2",
+      "skillPath": "agent-skills/3d/3d-underwater-god-rays/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-virtual-tour": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4505ab619699b0f5158bb01a9cf8c611d82eced4c9b38dca74409fe6d1358e97",
+      "skillPath": "agent-skills/3d/3d-virtual-tour/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-wood-lighting-scorecard": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "e0655b25c382b5ccb206802f6a2244fb9681524237b8c207fd65740f74e7cdd5",
+      "skillPath": "agent-skills/3d/3d-wood-lighting-scorecard/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "3d-wood-material": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7bb2ab22e6cf7625800120af09a5c53ba76dc5938f1f41e3427b88a385c6429a",
+      "skillPath": "agent-skills/3d/3d-wood-material/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "aceternity-ui": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "42e453a250bc0daa93b32b201a3a70f494fbe8bd14d4e9ab46a6b0acbe65dba1",
+      "skillPath": "plugins/aceternity-ui/skills/aceternity-ui/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "add-mouse-driven-orbit": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c703ec4f975ea449887a39c2009d3b490b65171a6b23f77b30be981e4fc19c26",
+      "skillPath": "agent-skills/web-design/add-mouse-driven-orbit/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "add-shader-cursor-trail": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "17cb9dcda4237d13c892d114dbc2cf6c78950bf2ec79b32f5d36fa2c4ed76116",
+      "skillPath": "agent-skills/web-design/add-shader-cursor-trail/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "aframe-webxr": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "745296c5a74e224260fceebf81755d6f3284cc0297299e33c403f4e53d49500e",
+      "skillPath": ".claude/skills/aframe-webxr/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "agency-grid-layout-minimal": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b0432ab3998fd17ad33143f2c490bcf507fc53527e179a8f04e8d891b53f1cbd",
+      "skillPath": "agent-skills/web-design/agency-grid-layout-minimal/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "align-diagonal-guides": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d3a7c4ec690fefdd35b9feed25f84256b0efdc7f690524a8f513ce64a10b3cf1",
+      "skillPath": "agent-skills/web-design/align-diagonal-guides/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "ambient-section-particles": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6868961c3cfd755704c97a0f873a32a10aa138db18ef2b61fb1cf388d1ba0512",
+      "skillPath": "agent-skills/web-design/ambient-section-particles/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animate-3d-construction": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6349ebcfb8eb1c4e37e1c38e798dfbf43ba76e1b859523408c6929dcb8b19ba3",
+      "skillPath": "agent-skills/game-development/animate-3d-construction/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animate-human-and-robot-hands": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "654258babef5d581b91ddb2f43ac01ba49c7d43c074e05d515bb17b997d1634c",
+      "skillPath": "agent-skills/procedural-film/animate-human-and-robot-hands/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animate-ink-landscapes": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f2fffed59b701b96da5c7cd7b4dfb68cc7ed59360d52a5b72416c5967b11ca02",
+      "skillPath": "agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animate-procedural-birds": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5d8b514cee88db8021ede93fa68e0a2298126d5ed2fced771a71980a71f10687",
+      "skillPath": "agent-skills/3d/animate-procedural-birds/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animated-component-libraries": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "2f526187229349d291cc682ec953ec57ba35c3f2fef6553cfde6ffb91e440514",
+      "skillPath": ".claude/skills/animated-component-libraries/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "animation-on-scroll": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "42fd324df9f8d150f3168f49a543e3c5ac740185e2753fe3048126171be823d6",
+      "skillPath": "agent-skills/web-design/animation-on-scroll/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animation-systems": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "161c26e7f0b59caa73b5e4109958742075574f137b060381e9cd393eb93ffe57",
+      "skillPath": "agent-skills/web-design/animation-systems/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "animejs": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "44f9ade0880f61041c326738b3fc39dc06887f9384fc8cf344c62503c8187f21",
+      "skillPath": ".claude/skills/animejs/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "api-authentication": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f6236d3b972391a80253edb34b507bb7ba699a880bc9cad848e58d9e880f1282",
+      "skillPath": "plugins/api-authentication/skills/api-authentication/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-changelog-versioning": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "ca05851bab6f10c0d6fe4fd8601979ddb884c44f644db2fe2f8b74315e499084",
+      "skillPath": "plugins/api-changelog-versioning/skills/api-changelog-versioning/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-contract-testing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "fb7820d2d206c0185bf31e5c1b4767d00ff2c88ec6260c8cf9083f3a6c321cc0",
+      "skillPath": "plugins/api-contract-testing/skills/api-contract-testing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-design-principles": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "543542c9225706891f4367c8d243fbf9b323b7b34d568990ede371506217d2ad",
+      "skillPath": "plugins/api-design-principles/skills/api-design-principles/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-error-handling": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "91239e07a94676a37de151e454c3510d321ce2cb0cad98d788b3b6d95934a5a1",
+      "skillPath": "plugins/api-error-handling/skills/api-error-handling/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-filtering-sorting": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e2d70032b3c3737dbdb9b6e5930b32bd24a17efd9b2fea2b1808fa7867050303",
+      "skillPath": "plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-gateway-configuration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a440d9547c390f489c2f25d80c196198b90a3bd1fdabd5a6a8c8747a11757119",
+      "skillPath": "plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-pagination": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "46c38058e43277cc8c0cfa3ffee0bbe406f296d59101becef53fccc32c95959f",
+      "skillPath": "plugins/api-pagination/skills/api-pagination/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-rate-limiting": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c6836f1d145202fd69cf73eb7af796934c854070f0fd0aeb0f60f51790a32af3",
+      "skillPath": "plugins/api-rate-limiting/skills/api-rate-limiting/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-reference-documentation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d247dee3d5acb3e0e31500dbcdbf1c453d8a77b5f0573e7a577f5f4ad38e94bc",
+      "skillPath": "plugins/api-reference-documentation/skills/api-reference-documentation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-response-optimization": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "64758febff7d9b1f993daf87f058937704a96e89a3c4636477009a290b354e88",
+      "skillPath": "plugins/api-response-optimization/skills/api-response-optimization/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-security-hardening": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d208bd000237a07b4b7c0cd91407e8127c1f87725b7e8892b8cbb5bbc3f0b123",
+      "skillPath": "plugins/api-security-hardening/skills/api-security-hardening/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-testing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a9d40044b486a8ac0444cf64e556a0a077da81ba4be8bab83de260541a41b1f6",
+      "skillPath": "plugins/api-testing/skills/api-testing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "api-versioning-strategy": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f2f80a4f9476eadf769ff9a39195b45d74370c3011ca165546586f9411db8b70",
+      "skillPath": "plugins/api-versioning-strategy/skills/api-versioning-strategy/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "app-store-deployment": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "25fe421fa459288d1bab15134b715d1aadd0d101f803f23cc141ea136ee3c97f",
+      "skillPath": "plugins/app-store-deployment/skills/app-store-deployment/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "architecture-patterns": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "ea43da64e72786b5d0fd069a24d7c91d0d2fac89403b7ee95547a515079326b0",
+      "skillPath": "plugins/architecture-patterns/skills/architecture-patterns/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "article-prompts-to-skills": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "376d761a1a2cfe6dab342212e5035245d904eb4836b0324eff4b8af41c4ce57c",
+      "skillPath": "agent-skills/codex/article-prompts-to-skills/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "atmosphere-background": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ea7baee354cf0732008c3f286ed821d471235b7078b2f011292b2f319018ea60",
+      "skillPath": "agent-skills/web-design/atmosphere-background/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "audit-ai-design-slop": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3397b8c0b2f8510f5eae67351501079e9e7a65189268ff62d7f4ce2b7da99d32",
+      "skillPath": "agent-skills/ui/audit-ai-design-slop/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "audit-reference-originality": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5ec229d4a035efe31e888259d44e393ab06c970c168bd19a5822c969a2cb0d65",
+      "skillPath": "agent-skills/codex/audit-reference-originality/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "audit-verify-explain-grade-5": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "89bc78b497db5afcb34fc818f8c2d08e47e90ab714360348a1e021ecb083ce73",
+      "skillPath": "agent-skills/codex/audit-verify-explain-grade-5/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "aura-asset-images": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a42439aa40acd4113564f8ae4902b1bea5c5c24de749bd27ca79efeda2bcb42a",
+      "skillPath": "agent-skills/media/aura-asset-images/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "author-game-foley": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "25778e738a092e27fc8df324c4971c977389aa056abf54f9ed5cfecf9b53ee63",
+      "skillPath": "agent-skills/game-development/author-game-foley/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "author-game-levels": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "bcc54ee427703362b4eddf5fe802e5e3465846ea82a4f78d5cd90fa7b36a8e27",
+      "skillPath": "agent-skills/game-development/author-game-levels/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "auto-animate": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "5d93d79f1ae5e45b460059d523d34554e030f76ab36dcc0a1017e2172f115900",
+      "skillPath": "plugins/auto-animate/skills/auto-animate/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "babylonjs-engine": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "989417e889df1fbc3749f0f996eebc12c392d0314fea3a385ee0b61abfdba6f5",
+      "skillPath": ".claude/skills/babylonjs-engine/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "background-grid-webgl": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d5591c2e97444c70454d4a96a85cf8e3ee2f76f825593c735ef6d6c98eaa0dde",
+      "skillPath": "agent-skills/web-design/background-grid-webgl/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "barba-js": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "ee871c54752e84dfe5e01b1b4ad6812d7f281b53819d720abc939624964432f8",
+      "skillPath": ".claude/skills/barba-js/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "base-ui-react": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "11b8f1bafa31c8f9c8b4f5a739e46b3ba66e5455450c7e7167dc3ea4e856a443",
+      "skillPath": "plugins/base-ui-react/skills/base-ui-react/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "beam-glow-states": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "196b4194533c2f4fab530796d69a86a9518218caa609fdce5750ae0d60115110",
+      "skillPath": "agent-skills/web-design/beam-glow-states/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "beautiful-shadows": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "fc3d904fbe5d14ae18ed8eb5b10e90c561a8093558c93f1a2252361b195d8da1",
+      "skillPath": "agent-skills/web-design/beautiful-shadows/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "blender-web-pipeline": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "a9e57513f74a0883f590a456d4fd4d1ecbb1420331188ee883500bf8dbd3f8b8",
+      "skillPath": ".claude/skills/blender-web-pipeline/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "block-first-person-camera-motion": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "45c47dd9fb57dd09f491deb9c8304c7b5668d4aab363f306f35fc41bf3506653",
+      "skillPath": "agent-skills/procedural-film/block-first-person-camera-motion/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "blue-cloudy-clean-modern": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9f8f6d22bac905fae077f91e8fc00c5e0f569d225633c55b744d72687671acd3",
+      "skillPath": "agent-skills/web-design/blue-cloudy-clean-modern/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "blue-laser-clean-glass-layout": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f4e7c8e1f34a7127daf21560244a671286b5b25a7063b013db27d3678d9ba941",
+      "skillPath": "agent-skills/web-design/blue-laser-clean-glass-layout/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "book-serif-index": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1ff179c74ee4457559e0f33bd6ecbf48572952c1a46256b51cde872bbde1e365",
+      "skillPath": "agent-skills/web-design/book-serif-index/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "bright-green-tech-system-webgl": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d0402e05dbc83c1ad6e197fc86e4502f97a3669d6b0d99e85842aaf7d94c6f57",
+      "skillPath": "agent-skills/web-design/bright-green-tech-system-webgl/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "browser-video-recording": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "e25e3e3b831c28d1f35c535b3d96643f34123a9df9b3bc2742c1f053eccc3b31",
+      "skillPath": "agent-skills/codex/browser-video-recording/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-3d-character-selector": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "423acdfdc99f62e96e84964b1d1acd20c09c1aa01f169e92ee52603dbada9a74",
+      "skillPath": "agent-skills/game-development/build-3d-character-selector/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-awwwards-quality-sites": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8a661b539323c08d28ece1b242de7285403469bfc0a09028f783cfc9338dcae6",
+      "skillPath": "agent-skills/web-design/build-awwwards-quality-sites/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-daily-inspiration-sites": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3262e1de803741807336c39be1ed32901ab53807cf016f792c8d3dde0c0fb64f",
+      "skillPath": "agent-skills/codex/build-daily-inspiration-sites/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-elemental-spells": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "cd7d70bc0eda24e7f5835fe5b97e55c4375aaeebbf47ae2e6230196b087c8d38",
+      "skillPath": "agent-skills/game-combat/build-elemental-spells/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-first-person-spellblade": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "57cfc66f2a32985bbb91f1ed020e7f434ca5b6cfa575b09413c787f931ae4ae5",
+      "skillPath": "agent-skills/game-development/build-first-person-spellblade/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-audio-feedback": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "80fad632da978194758698c9f8e75ad0c8d45bf3a7ba267fcd75e30f7a1c1391",
+      "skillPath": "agent-skills/game-development/build-game-audio-feedback/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-camera-controls": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "24c22889b8c2695834d0804fa6dff42e09f2024d6832386708b82b0bba652e8a",
+      "skillPath": "agent-skills/game-development/build-game-camera-controls/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-changelog": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4195288c7701803438fcbd73e803d5c4b51d103f685485c1c4bba948c239076b",
+      "skillPath": "agent-skills/game-development/build-game-changelog/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-cooking": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8b712940ebfbfedee4428ade748287dfff94b38ec466e23ead59416dfe27ffa2",
+      "skillPath": "agent-skills/game-development/build-game-cooking/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-farming": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d784e25a6d50d76abaa53460a8727a4e05135e206df45604769ab92925137f31",
+      "skillPath": "agent-skills/game-development/build-game-farming/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-fishing": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "74e0eff518a9dd9d2816cc8339e111ef2e44957273f1d6bdafeb7aa89c8319d4",
+      "skillPath": "agent-skills/game-development/build-game-fishing/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-inventory": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a4370b7f2b114de0e0b776511c2177e740d110ea9f8926f68d808a87109432c5",
+      "skillPath": "agent-skills/game-development/build-game-inventory/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-map-editor": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b2e1d9b9b219077b7d71db4f895f3e7343ba4e3d22d7da4d05c704f62ed448ee",
+      "skillPath": "agent-skills/game-development/build-game-map-editor/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-game-monster-system": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "0c866252c5c726a0fa377576beaba7683efec8f645c634a6ccc51a3791d6af7e",
+      "skillPath": "agent-skills/game-development/build-game-monster-system/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-hybrid-game-assets": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "64100e7cb089b320c534d09a0ef40c3bb58a30ab7ad6487b10978afeb0013fba",
+      "skillPath": "agent-skills/game-development/build-hybrid-game-assets/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-interactive-particle-trail": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8388a2a807037070b47d8099f59b1321f46f17673607b2df61d9c1cc300a24d8",
+      "skillPath": "agent-skills/web-design/build-interactive-particle-trail/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-isometric-arpg": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "54871d9e25005ada7a609e6007983bfe3b8683a534b8a450ef52580795fa7596",
+      "skillPath": "agent-skills/game-development/build-isometric-arpg/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-lens-raindrops": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c162f4f95bd9a86f2accb6e2b436f4abda86accd92fb3b58272400cc3d803c49",
+      "skillPath": "agent-skills/game-development/build-lens-raindrops/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-mobile-threejs-games": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a3e8f2342f5bdedf95df02a3514f26151277d03836acfc030dd2bc100d3241f6",
+      "skillPath": "agent-skills/game-development/build-mobile-threejs-games/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-point-cloud-scan": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "49b5dac554132636085224597f5fe4cf7c10693566b023309145d45a4da8b30c",
+      "skillPath": "agent-skills/game-development/build-point-cloud-scan/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-retrofuturistic-3d-worlds": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d256c68d220e6de32005b9d2900310918eccd4b62f23b98f37308894b2383808",
+      "skillPath": "agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-rigged-game-assets": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "787637857f1126f865ecd713c76f16eb714f6c097bb2fea479e36bb9f5424863",
+      "skillPath": "agent-skills/game-development/build-rigged-game-assets/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-threejs-enemy-systems": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7d1315950f2a7ff80ada2073f4d52c9b489a204bd914396bb743e43d20356388",
+      "skillPath": "agent-skills/game-development/build-threejs-enemy-systems/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-threejs-scroll-worlds": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d6d4d42844d6462066b0502789b3bbd2529b620dfc273c4f7c530692953ed350",
+      "skillPath": "agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-ultra-realistic-game-interiors": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b5e04634a0ddf09c24cf2eee9899e03083c958e21aa0637393386a928f005c9d",
+      "skillPath": "agent-skills/game-development/build-ultra-realistic-game-interiors/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-vesperfall-review-assets": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "95d8e8e92185487f4a4e32de1dab27bdcd5f3b0c816f28de7c50d82e4bf1fcb8",
+      "skillPath": "agent-skills/game-development/build-vesperfall-review-assets/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-wayfinder-hud": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d86ddc446416e03f7099ee90f66b975dd6a3d5426aaa30a0c643e02c0ed14d49",
+      "skillPath": "agent-skills/game-development/build-wayfinder-hud/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "build-wireframe-scan-reveal": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f2841fc8649890f089a19059ecde36d06578eb670cee33179a689ec84bcb66c4",
+      "skillPath": "agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "bun-bundler": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "434b6e530fca8f4508b391edec4789e5f16aa4c15ebb592df8967e25df48aab7",
+      "skillPath": "plugins/bun/skills/bun-bundler/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-cloudflare-workers": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "2898a862519f074673866c25d65a0b6d4c89d0a3980cae192a7a709f7b51aa06",
+      "skillPath": "plugins/bun/skills/bun-cloudflare-workers/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-docker": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a54087f6d0fb610021fb808187228953ff28d4e749e0c4209c5938f719c23d41",
+      "skillPath": "plugins/bun/skills/bun-docker/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-drizzle-integration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d8c3ee846bd04a40a52f1ffecf6e023b2351079a62c784d3a4c0c4fd42c438bc",
+      "skillPath": "plugins/bun/skills/bun-drizzle-integration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-ffi": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a0b09616bd2fd71226a2a4f54ea9cebbe38c678b43ccc5fbe162b45bf60ba3ba",
+      "skillPath": "plugins/bun/skills/bun-ffi/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-file-io": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "4da1f393d667040fbdd90c78ad891c71cec8b2f148b47a84e17c54e462ee4d04",
+      "skillPath": "plugins/bun/skills/bun-file-io/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-hono-integration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a7e9407996e455098033bf8a6df610e7c43b484155d71204e2463664e80e8503",
+      "skillPath": "plugins/bun/skills/bun-hono-integration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-hot-reloading": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e79986fc9e6d9d5dc398beb40db7fb6b21267793b65d38b03ba74872a155af70",
+      "skillPath": "plugins/bun/skills/bun-hot-reloading/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-http-server": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "44dc15e8c6aeeca027e68b451ccc95f2c5232236b3216459351776f4f35922ae",
+      "skillPath": "plugins/bun/skills/bun-http-server/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-jest-migration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e5e2b93b688f8f5f8d5d7ddbc680a8622cf62595ea6f656cd451683e8d96a405",
+      "skillPath": "plugins/bun/skills/bun-jest-migration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-macros": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8b8c19e152014323bc8758f2b942b096bf7d6bf801bb292054ee4a045ceb5867",
+      "skillPath": "plugins/bun/skills/bun-macros/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-nextjs": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "556db5977fb8f3e8ee6b7e0251dec648c6ec6cd50ababf3dcd6329ff222b2673",
+      "skillPath": "plugins/bun/skills/bun-nextjs/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-nuxt": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e3a9b9f68a3f7a4b04ff915c3933d15b67f7d327b39ede677388afc6df24bebe",
+      "skillPath": "plugins/bun/skills/bun-nuxt/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-package-manager": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "535f45bc02dcdaa39eac0c82e9469c238acf80b0259282c60d5dfe60d6b55956",
+      "skillPath": "plugins/bun/skills/bun-package-manager/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-react-ssr": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "148c45382a07edbe303db5479d4116beec4feb641366d229a19c9fd593d3e0af",
+      "skillPath": "plugins/bun/skills/bun-react-ssr/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-redis": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8c0997520e0492e7ed688dfb1458add2bb5e9b8401e390d813ca11647b51380d",
+      "skillPath": "plugins/bun/skills/bun-redis/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-runtime": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "7e515e2d4995c0ca87d3d60eb0a8d37efae5ea60ecf1ac5378c4c3f86641c9ae",
+      "skillPath": "plugins/bun/skills/bun-runtime/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-shell": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f0b8b860f863c248c479c609928ae302198c7fbdb315b6d37657154daf3e9a4c",
+      "skillPath": "plugins/bun/skills/bun-shell/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-sqlite": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "b109649cfa907cfb3c78af8dd0fcee1c9be4359b25849feee7594553c3d398f9",
+      "skillPath": "plugins/bun/skills/bun-sqlite/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-sveltekit": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8b0760f6693e2474b5c38c5f333bffb397219f7cd329a215ec493c47b6203841",
+      "skillPath": "plugins/bun/skills/bun-sveltekit/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-tanstack-start": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "977cd6d7e28756ac153f942c6e0041af80a1cbeca44f8a2b6cdeda523b0ba2bc",
+      "skillPath": "plugins/bun/skills/bun-tanstack-start/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-test-basics": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a7699f51b31a77822cd8539c72d900bf0cfe441b9a87c0e37346d9e51df87041",
+      "skillPath": "plugins/bun/skills/bun-test-basics/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-test-coverage": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "032ff315f70c32a5e019589fc5d5cd969f102585cc28eecdee50ce3bb200dd89",
+      "skillPath": "plugins/bun/skills/bun-test-coverage/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-test-lifecycle": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "ce3dbcbdb50504023e39bd8998035bd43956099df15bb31b9a3f3dccaf6cdb8b",
+      "skillPath": "plugins/bun/skills/bun-test-lifecycle/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-test-mocking": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "99029fb4e3d22a0d22d1dbc94dee1cbabf534d52d105a33e0131d913a276993e",
+      "skillPath": "plugins/bun/skills/bun-test-mocking/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-websocket-server": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "196615c16186d741cefbf70f5bba2e0203b9fc80ae4952effca9c967be818438",
+      "skillPath": "plugins/bun/skills/bun-websocket-server/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "bun-workers": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "6fa87f4911fee27ac35df218394a539ae238bc66bbaf8b19e977bea978ef8f68",
+      "skillPath": "plugins/bun/skills/bun-workers/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "character-turnaround-sheet": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d81c2ca20838ab25af42626fcde7f3bd735cac0125754dedfbf981b6d6181086",
+      "skillPath": "agent-skills/game-development/character-turnaround-sheet/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "cinematic-gsap-lenis-motion-system": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "fbb714a9d82c6d34bb27f20919773897c73c9ddb3744f032c9ea484ebbfd6102",
+      "skillPath": "agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "cinematic-scroll-storytelling": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "43323e819aecaa8a4fde5d45a900070a5cdf87982187837ea58fb463cb18f86a",
+      "skillPath": "agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "claude-code-bash-patterns": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d8bd6b3fec627a65a972a342d4ea22056b17f18da7f89e3e9dc65647ce19bbc1",
+      "skillPath": "plugins/claude-code-bash-patterns/skills/claude-code-bash-patterns/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "claude-hook-writer": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "935c5759d4c2ab1974b7bcfaaebafba30594ff2dd39027405fd59840f77f34d3",
+      "skillPath": "plugins/claude-hook-writer/skills/claude-hook-writer/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "clean-minimal-beige-light-mode": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "610d4f1f9cd7db63df3fe9e7d9858513118f423a7ac4f8a4fd66564ee6d43781",
+      "skillPath": "agent-skills/web-design/clean-minimal-beige-light-mode/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "clefcut-cloudflare-remotion-video": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "40e914852b6412191a3218bfe3f6d3eeebaea273c99e48d86ae210ef45b69807",
+      "skillPath": "plugins/clefcut-cloudflare-remotion-video/skills/clefcut-cloudflare-remotion-video/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "clefcut-cloudflare-video": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c651af86c52733436ad4e009c91fc53ac14df0df93dc30820372d6232615309a",
+      "skillPath": "plugins/clefcut-cloudflare-video/skills/clefcut-cloudflare-video/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "cobejs": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6852ef8362d9f3df12290dbe6c207d63dc56040e24b66ca439db563735fbb095",
+      "skillPath": "agent-skills/web-design/cobejs/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "code-review": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "81b4114d149099ebf1a136b043415fb46f90d21147342e9cda65523d460cf04d",
+      "skillPath": "plugins/code-review/skills/code-review/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "codex-gpt-image-2-5-flare": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b6c7ce470ac3c6307950ab887505b125ad32afef90392e0da7369dccf8819932",
+      "skillPath": "agent-skills/codex/codex-gpt-image-2-5-flare/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "company-logos": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f38826575609d93ef3d17b662ffcb346d0718e25d285748e5923afad639ddc81",
+      "skillPath": "agent-skills/web-design/company-logos/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "compose-a-woodland-landing-page": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "81e477a1ebbea32145e04a196db3482b712320680dd4b03f957467d64df55b4c",
+      "skillPath": "agent-skills/web-design/compose-a-woodland-landing-page/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "container-lines": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "73e8be086598dd3627b624eaa71a46f343e64649fe4ed349bee12ded319ad1ef",
+      "skillPath": "agent-skills/web-design/container-lines/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "control-camera-lenses": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "483e6b38f4b5c9a928ec742e2422e5b432377bd46ccba8e7f39063331a7eba7e",
+      "skillPath": "agent-skills/3d/control-camera-lenses/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "corner-diagonals": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "cc13be552735db3097d6c68e562f935ddecf5c600dcab74a9678c2d3e6cb7a41",
+      "skillPath": "agent-skills/web-design/corner-diagonals/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "corner-lasers": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "fa76a0915d4ddf186b1945a171a5878c8e023cf1a0f469fcb386830fc8502349",
+      "skillPath": "agent-skills/web-design/corner-lasers/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "create-ai-avatar": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "39ac8ec759c97ca6b51b3bddfd7a54ac81656b8d78ec0e1f1d9e6512a5f627f2",
+      "skillPath": "agent-skills/media/create-ai-avatar/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "create-game-vfx": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7efd7f27c26086362ae4a72275f28b2cb97769672ced91c2909cb3c0ad141be8",
+      "skillPath": "agent-skills/game-development/create-game-vfx/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "create-photo-grid-ripples": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1d562d005d511f7e411d4be53222a20a7ebcf226749251cb88b58161a71aa921",
+      "skillPath": "agent-skills/web-design/create-photo-grid-ripples/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "csrf-protection": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "050e7a1334de17998b025ffee1315d9120f260c762790c5acb35d0f65408e42d",
+      "skillPath": "plugins/csrf-protection/skills/csrf-protection/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "css-alpha-masking": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "32498ade7eeccc6c933873b2dbac144c617bf87494d926c70151190f1da7e889",
+      "skillPath": "agent-skills/web-design/css-alpha-masking/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "css-border-gradient": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b05b7c94f6ecd98648b8283e135ea4afccbc69a2ed7115ff1e2631808ead7ed1",
+      "skillPath": "agent-skills/web-design/css-border-gradient/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "cybersecurity": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "689ab379ccfa33680682ee3c87245e2d3969693a65f4c831b0c15112c3d0aff1",
+      "skillPath": "plugins/cybersecurity/skills/cybersecurity/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "daily-ui-inspiration-capture": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "e007041486ce61c622e21cc81666dcca26b6627bebfed13de516926b7a52d4a1",
+      "skillPath": "agent-skills/codex/daily-ui-inspiration-capture/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "dark-blue-contrasting-clean": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "db9b44071850336f19d02f8bba248fa03d8e91715557886962965ae4ec15dc2d",
+      "skillPath": "agent-skills/web-design/dark-blue-contrasting-clean/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "dark-glass-clean-layout": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "32a86fcabd60af7d8747ff473349d6f8a992a488ae3ad3b29a93f04220d0fba7",
+      "skillPath": "agent-skills/web-design/dark-glass-clean-layout/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "defense-in-depth-validation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "2f46812303f09a074166e8beb871580298a6ff958826cbab4b14fa29bd893264",
+      "skillPath": "plugins/defense-in-depth-validation/skills/defense-in-depth-validation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "delegate-my-work": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "01707907b03b4c3e1dd4c5d38b8d010ccac9d55e5808b22d7666b4bbd3fc9311",
+      "skillPath": "plugins/delegate-my-work/skills/delegate-my-work/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "dependency-upgrade": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "09e5543c7ab84c80cb8991f04117d349d57b4a1927e8cca3fd4245c02d062126",
+      "skillPath": "plugins/dependency-upgrade/skills/dependency-upgrade/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "design-action-combat": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7378a1d08c4cc2d2fbff7b118f5c239eb7c02bc8c95343e6aa9d34b9b7d2501f",
+      "skillPath": "agent-skills/game-development/design-action-combat/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-first-ui-prompting": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6ddc051f3401e74f56763a8e5cfba3f300e66c714c51b4364b247d6a330f84f9",
+      "skillPath": "agent-skills/ui/design-first-ui-prompting/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-game-encounters": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "052aab643bef269ba57f7f476b8c544be388ea1103a4af10378829db5440304f",
+      "skillPath": "agent-skills/game-development/design-game-encounters/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-glass-game-hud": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "bd15fc13aa6a4d64b145a55c0cf99d8013ba3824700f257ca57597957f4cb896",
+      "skillPath": "agent-skills/game-development/design-glass-game-hud/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-motion-for-shot-transitions": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c35b5f03885079f0b95d7522b29b5873d9b7e124029e820b90dbe0e89b3057f1",
+      "skillPath": "agent-skills/procedural-film/design-motion-for-shot-transitions/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-neoclassical-pages": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "07a03d5f2e8cef42c96959367142477c7e22388efc9c1e7bd2ec9e4ef28e11bd",
+      "skillPath": "agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-review": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "74725622a9c3b8ca97e7632c92e81e9767f95d7d4ca47f501213b0b1dc53ef96",
+      "skillPath": "plugins/design-review/skills/design-review/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "design-spatial-ar-readouts": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "06631f8c68a65bb76a95ca251f48ace0dffb88180823d5042d3693a9fd0707d8",
+      "skillPath": "agent-skills/procedural-film/design-spatial-ar-readouts/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "design-system-creation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "bfd3ae80f125292873d5467a6a6ba29c8efa6dbc79bd5e7082a2808d45393134",
+      "skillPath": "plugins/design-system-creation/skills/design-system-creation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "digital-twin": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d56a1c61dbb6a4b4fce1a4c00c02ff55955898753d8b9139ae5ac240f20fd9e7",
+      "skillPath": "agent-skills/media/digital-twin/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "direct-procedural-short-films": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b5007a4d4884dc1c1519cd3b014d7e2f13eab2fe0a461942d9982f715b5bdff5",
+      "skillPath": "agent-skills/procedural-film/direct-procedural-short-films/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "dither-ascii-ink-hover": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9c1c395116accb34899b576f84ca8aae4117df7eb1449e7b4b30764d0be73a0c",
+      "skillPath": "agent-skills/web-design/dither-ascii-ink-hover/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "dither-background": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a40ab93636674020c6e34561495d2dbcef92ca095c0545995396afcfab25ae2a",
+      "skillPath": "agent-skills/web-design/dither-background/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "dither-laser-dark-mode": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "91baaf7aaca7876f6871d6693928c215f2c3fa2527d2a2e04e3f0a7a6ccd47a8",
+      "skillPath": "agent-skills/web-design/dither-laser-dark-mode/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "documentary-brutalist-agency": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "762859d940be8d5349d1e32991cbc19fdcc9b5def67b91ea23f71a1a72a03c56",
+      "skillPath": "agent-skills/web-design/documentary-brutalist-agency/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "drizzle-orm-d1": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "b620570e5f3566b7fabc9a89d198a26cff7c95db343f12c427736d5c80cb2067",
+      "skillPath": "plugins/drizzle-orm-d1/skills/drizzle-orm-d1/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "editorial-portfolio-chapters": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "933026f5dcff5de8031b8b96fb6c9822a7cf5a4b482ade3926c570bc25104e0c",
+      "skillPath": "agent-skills/web-design/editorial-portfolio-chapters/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "editorial-service-booking": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5023ab93684f9ec6d120bbcdba473cca604e658b0e5b667febc7932bcc50b659",
+      "skillPath": "agent-skills/web-design/editorial-service-booking/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "editorial-tech": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ba465753e3cfb873abbbeb8b2e0387294495ad8c20a7c3f62a142a0410995dbd",
+      "skillPath": "agent-skills/web-design/editorial-tech/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "elevenlabs-tts": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5f302a0103110a6ed37dda00598fa277af01c71ac00a399f61d1c94f361fd12f",
+      "skillPath": "agent-skills/codex/elevenlabs-tts/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "endless-riding-parallax": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "57e1cc1aed634eea97df6fa9d20123f247962e2806604246074a0cc6466fc3e9",
+      "skillPath": "agent-skills/3d/endless-riding-parallax/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "falling-leaves": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "0aaebcf9ce87d40af7149ca2ff8868d9cc36f586c1386d20236663fd3e0dec38",
+      "skillPath": "agent-skills/web-design/falling-leaves/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "feature-dev": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "637c68981a2fd737883e69cae797ab7e2cb79daa82f433bde1bfea315ccb295a",
+      "skillPath": "plugins/feature-dev/skills/feature-dev/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "fire-paper-loader": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "76cf954d94591f4ae9133a9af2c18701e2fcde688fed11903c9558ca52a1302e",
+      "skillPath": "agent-skills/web-design/fire-paper-loader/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "forest-floor-specimen": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1e672a9c6cfa103aed940b7cda418f94a26b6f91b84a6d1f0e32830773d61349",
+      "skillPath": "agent-skills/3d/forest-floor-specimen/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "framed-grid-layout": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3cc1709ccaf3119b46e80d71f8fd898434b2c5aa372bafb969d95cb7b09a9f19",
+      "skillPath": "agent-skills/web-design/framed-grid-layout/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "framed-tech-dark-border-gradient": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "314d9917341b1ec9a9615bd93d853844db71c5244a5e6775261ea8bf21c3f030",
+      "skillPath": "agent-skills/web-design/framed-tech-dark-border-gradient/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8bad20b1442218d8e46194c51557a3eaafa7288269f837574315c3f8d3533c36",
+      "skillPath": "plugins/frontend-design/skills/frontend-design/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "funky-purple-container-tech": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "0746ae98393dbf97345e37dc1ffaaece26e1209b4225f041b25e3ca8999114fd",
+      "skillPath": "agent-skills/web-design/funky-purple-container-tech/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "game-dev-character-model": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "72c5a3331ced3159646796734ec6c335a683e5b456c0cebc6d0541c296e329f1",
+      "skillPath": "agent-skills/game-development/game-dev-character-model/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "game-dev-combat-animation": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5c77feb9bdba3a9a109c2124b2dabaebe3648866714c95006f53f3fd304ac1e5",
+      "skillPath": "agent-skills/game-combat/game-dev-combat-animation/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "game-dev-combat-skill-polish": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9c2970c868bf90476fdfb57a76a4555ab7c6c429e02800d9d5eb298d6334c1ec",
+      "skillPath": "agent-skills/game-combat/game-dev-combat-skill-polish/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "gemini-cli": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "bf54105c3c96508818a03f5c4495f69e8b371570fabfbba6e1bb154f1dfda49f",
+      "skillPath": "plugins/gemini-cli/skills/gemini-cli/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "generate-ledger-logo-register": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b2bb72caba0e846a4ab3d1053591eb73fe9a95bc0466b3395e457c1171ac4d1a",
+      "skillPath": "agent-skills/web-design/generate-ledger-logo-register/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "generate-reference-inspired-brand-worlds": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8774e058e7aa6ec1441a3296a9c383e68cadfec39c67512b604cc987dc467090",
+      "skillPath": "agent-skills/codex/generate-reference-inspired-brand-worlds/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "genjutsu-scene": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d8e3f4a7333242d24efb09d14d3d85091481d6e6155e47943c5bd98cd447529b",
+      "skillPath": "agent-skills/video-editing/genjutsu-scene/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "github-project-automation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d5ab7507d8c4eb2770eb24ebd0b0f9dceaed72020e948aeb1b9a3a85ac961281",
+      "skillPath": "plugins/github-project-automation/skills/github-project-automation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "glass-dark-mode-clock": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "57be5ae9d28752974beca99681a431d92907e0955a271610a330e6048aed59b8",
+      "skillPath": "agent-skills/web-design/glass-dark-mode-clock/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "glass-dark-ui": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8392c1d894523aca29e4bc343d4a538a0d67e6b76461749f18695b998b6a4dd9",
+      "skillPath": "agent-skills/web-design/glass-dark-ui/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "globe-gl": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c9c0f1016591a07d6d14a04b666cd5433f4da9ceb2cefe2654556ebee1c11f68",
+      "skillPath": "agent-skills/web-design/globe-gl/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "globe-particles": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ee0fa3131c1e7ca1afea82eec2dc6044e3f5b8185a918c6324e33ee102727be9",
+      "skillPath": "agent-skills/web-design/globe-particles/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "gooey-blob-system": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "35ff73d8627f20d0eb2c63b6fe2fcc6ad95709c4b36c55bc3925e5450270e2cb",
+      "skillPath": "agent-skills/web-design/gooey-blob-system/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "gradient-border-flashlight": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d0580b266bf31cd049e6c1193658076f4c0ffa03e1e0e7b6b53e970e7c8f0a52",
+      "skillPath": "agent-skills/web-design/gradient-border-flashlight/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "graphql-implementation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f06f31d2965776aa4db9fef1e20cd14cd4f9b50a93dc4f5aefe6b6f3f117cbcc",
+      "skillPath": "plugins/graphql-implementation/skills/graphql-implementation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "gsap": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a44c062a2cc67af35e80f5c4f0f5c5390e5b1476b21d2b0a6e92991765d4301c",
+      "skillPath": "agent-skills/web-design/gsap/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "gsap-scrolltrigger": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "10d2eccd5795f0d825df997898e88cd016f6f53227da1e757939e92d82b54430",
+      "skillPath": ".claude/skills/gsap-scrolltrigger/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "gsap-scrolltrigger-storytelling": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "717c449bfbbb0a976cd0957563eff9e263f44ec0f8f7cf0a77c3a45a4586d279",
+      "skillPath": "agent-skills/web-design/gsap-scrolltrigger-storytelling/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "health-check-endpoints": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "7c5de33109b6780c3ec7d761d2e951ecd02770b6bc54d1b5d0eee98a780433c4",
+      "skillPath": "plugins/health-check-endpoints/skills/health-check-endpoints/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "high-contrast-skeuomorphic-clean": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4dc47a1ba35444d380b16c2c445c5fed114196034830aec82430528a204119c4",
+      "skillPath": "agent-skills/web-design/high-contrast-skeuomorphic-clean/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "hono-routing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "3d90fc8095b626dbc21448fb84d719b623a7a331ed75eb9bac145d13e3f58510",
+      "skillPath": "plugins/hono-routing/skills/hono-routing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "horizontal-scroll-scenes": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9cf02cafc289138483d3744b9daf98583bd9b1ffdd3a2ab2ab893f2ca92b8ef2",
+      "skillPath": "agent-skills/web-design/horizontal-scroll-scenes/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "hover-particle-dissolve": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8bcd6d40a651d492bb974f499d2358d1774ab33d5a78512f1decff869883edbc",
+      "skillPath": "agent-skills/3d/hover-particle-dissolve/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "html-demo": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6828f2c15d775081353a02e98fe68ba028df133a215aed3de9cb068b1bef14bd",
+      "skillPath": "agent-skills/web-design/html-demo/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "html-explainer-video": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a9fb3f8efa64b29e034e69fbdfe1edc652e1077dfd4c535fcd58fc36b0cde869",
+      "skillPath": "agent-skills/media/html-explainer-video/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "html-reel": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "548bce96b62d0478e63f00b389930cfede1327f1a55563bd6c87bfae369527db",
+      "skillPath": "agent-skills/media/html-reel/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "html-to-interaction-prompts": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4ec561dbcf308eb0081f362552ceb5119d93881e9fc8004baac7977e576dd047",
+      "skillPath": "agent-skills/codex/html-to-interaction-prompts/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "hugo": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c1adfadfa5bbb9a085a4ea29c28e7d12c016a27280eeb5d97ef2ce26974fbd86",
+      "skillPath": "plugins/hugo/skills/hugo/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "humanize-writing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f6bab87d01d9f9d85b4b4d9a65da65152c46d0842e193e79155da848c8b2f877",
+      "skillPath": "plugins/humanize-writing/skills/humanize-writing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "idempotency-handling": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "797003ff89cf2bb76445a6ddbe0b8d9aa6632b773a0081a8cf190c2905d9bcd0",
+      "skillPath": "plugins/idempotency-handling/skills/idempotency-handling/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "illustration-framed-panel": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ab546d5f9e2b5edec4c6fdbb7c0fba8a2969c0460e53a62aa8fbc909de3d9813",
+      "skillPath": "agent-skills/illustration/illustration-framed-panel/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "illustration-grainy-gouache": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1d1ce182c14ca912d26b1dfd259e2073bc0305eff54b0695b1cde8d8226550e1",
+      "skillPath": "agent-skills/illustration/illustration-grainy-gouache/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "illustration-halftone-line": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f9ab02e4daf8161d65a62729c9e21f91bed829ed52a77b79f0bea6364d374039",
+      "skillPath": "agent-skills/illustration/illustration-halftone-line/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "illustration-ink-sketch": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3a8218af5d416066370b429cf81ff0b92576898ec883137d1fe71c1a24caaef5",
+      "skillPath": "agent-skills/illustration/illustration-ink-sketch/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "illustration-line-interior": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "da31781f680cee290312c321092d50333cc292bdeeb0bec6b32a739e75a2c880",
+      "skillPath": "agent-skills/illustration/illustration-line-interior/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "illustration-one-line": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "47f52e424713ee86582041f9b789720d9f2c22770a592c9a4ec2886370e05232",
+      "skillPath": "agent-skills/illustration/illustration-one-line/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "image-first-grid-layout": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ac01bf03737dca0af8b1320701b31787557d89d37759a99fb2422b8d74060529",
+      "skillPath": "agent-skills/web-design/image-first-grid-layout/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "image-optimization": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "6514998327340ad1cb965be0a5b140e20e44c4aa7e135291797ece320350bbe4",
+      "skillPath": "plugins/image-optimization/skills/image-optimization/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "image-to-3d-character": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "134307c375d4574b8a9afb1890e8a9562155e764b87f4360d929ef33ca5d82a4",
+      "skillPath": "agent-skills/game-development/image-to-3d-character/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "image-to-code": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "95eb38f750f046fafe47f4c053f2a075ed07f2ae1925774a6f435c81f503fba8",
+      "skillPath": "agent-skills/web-design/image-to-code/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "image-to-rigged-character": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a005df35e2f8c69601385531f18d8bd834a301c1dd05437d3c15b4e5fb0b6d86",
+      "skillPath": "agent-skills/game-development/image-to-rigged-character/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "fd00b34ef636a3b69b82e500b18370664dc9274e",
+      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "implement-fog-of-war": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d60e35ae57d9fd916d7989071808b657b4512e2e02aad399d8400aa2bafefaaf",
+      "skillPath": "agent-skills/codex/implement-fog-of-war/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "inspira-ui": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "0c9e7321a9bb6a1275f15650da5c8a8a5d69469e992c32bb8081c110728165f0",
+      "skillPath": "plugins/inspira-ui/skills/inspira-ui/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "interaction-design": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8c8fd3ff41231645e92076d6d29bd05234ad248f31f6cd04c6943402ddef1dba",
+      "skillPath": "plugins/interaction-design/skills/interaction-design/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "interactive-topography": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f65c4d4c3e2e24cd46be4c70f67717eec668204008a0baa6a4880943118b803e",
+      "skillPath": "agent-skills/3d/interactive-topography/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "internationalization-i18n": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "0a167664b576ce4d5cdfa202aa4acf4941422a30b4c723c6ed27c75e536e56df",
+      "skillPath": "plugins/internationalization-i18n/skills/internationalization-i18n/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "iterate-until-verified": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "70c9ef962608be4116cb1a9189a54a1966a373a81652a836fd38c64f73357bd9",
+      "skillPath": "agent-skills/codex/iterate-until-verified/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "jest-generator": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c44fd961c20ca929b26946604c87fee0309f40d1d26b86002281d2dccbe96cbd",
+      "skillPath": "plugins/jest-generator/skills/jest-generator/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "kpi-dashboard-design": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "419ea6a8abc96610526bf9cbd670b500888b42deb85c87544d7e7ea6a7775188",
+      "skillPath": "plugins/kpi-dashboard-design/skills/kpi-dashboard-design/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "landing-page": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "520f9faeccf4a13c230b8357a5812e87eb4b20694b667055b2af5bf157fed896",
+      "skillPath": "agent-skills/web-design/landing-page/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "landing-page-to-tutorial": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1b6dbb2b3017f559185520e17d5ca5a0c5d983752a06d51f59057a5ad6013cb5",
+      "skillPath": "agent-skills/video-editing/landing-page-to-tutorial/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "light-a-threejs-workspace": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ce6e6a685331ae825c91d493d7495a4c33aea6af5d2bb2dd2e5382c0c5fa7302",
+      "skillPath": "agent-skills/3d/light-a-threejs-workspace/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "light-mode-paper-technical": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5205f65c673e8ee974cf6d2e71ea29ea025c412996d6e836f7a3f6191560f78c",
+      "skillPath": "agent-skills/web-design/light-mode-paper-technical/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "light-photorealistic-threejs-sets": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b8eb2bc038b1052ff4307efc4360585573bb691fc8d4c3b2a8fadd63c75a84a2",
+      "skillPath": "agent-skills/procedural-film/light-photorealistic-threejs-sets/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "light-threejs-backgrounds": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8cc06cc4961b41abe5a42b40ac28a2ac36e242a546bc1c0a100a4625cec653b2",
+      "skillPath": "agent-skills/web-design/light-threejs-backgrounds/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "lightweight-3d-effects": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "055ee1819fdea067337076c54bd378c38ab48c7c43f4bc9a78aa6c479b6cebb6",
+      "skillPath": ".claude/skills/lightweight-3d-effects/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "liquid-metal-border": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "038dab1369b183631ac555ce609771aef38704f75546dbfec599eeaf7b203b16",
+      "skillPath": "agent-skills/web-design/liquid-metal-border/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "locomotive-scroll": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "c5d1ce3f60f2f090d23bd1db3aba64771770f1c76e8b9cad15af049b49dd76e8",
+      "skillPath": ".claude/skills/locomotive-scroll/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "logging-best-practices": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "bddc9e9655db58bb5eedebdea6cd935d7ed2cd963e354583a26aa1b98531e0f9",
+      "skillPath": "plugins/logging-best-practices/skills/logging-best-practices/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "long-video-to-short": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "abc4aadc27b79c595986e61efdc5b184a5f6bcc89fe0a8049bd6d855360edfda",
+      "skillPath": "agent-skills/video-editing/long-video-to-short/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "lottie-animations": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "fd15f9bdf4fc749b57dd0179e2a2a8b2b98eb6245375bac10f28da0ecc9ac1e1",
+      "skillPath": ".claude/skills/lottie-animations/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "making-of-film": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c8c92441dcc9ba25ece014bb74881824e8b15af8bc4aaaa7fd2dfc68c89363ef",
+      "skillPath": "agent-skills/video-editing/making-of-film/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "marquee-loop": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1dfcafb25d0a609316221c1626cbe4e72409e269e61e394eb39b7964c53d58da",
+      "skillPath": "agent-skills/web-design/marquee-loop/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "masked-reveal": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1ac997fd07a8c840e192bb34ed3af22e32a8ab73cbaf937b86a4d3bd4db13417",
+      "skillPath": "agent-skills/web-design/masked-reveal/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "matterjs": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "76690adece74b7fdc6c07c7ea7986f39d7a1c5d9cb1c664fbca015eed2573131",
+      "skillPath": "agent-skills/web-design/matterjs/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "maz-ui": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e8d1490fe205156251bd5a72b0b1e164df7045cbff932ed6ab9f116d51ff7953",
+      "skillPath": "plugins/maz-ui/skills/maz-ui/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "mesh-gradient-dark-blue-clean": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a7eb5e0f7714828146fa767bade57565169a11da3fe21ddc74db2d6385e5f915",
+      "skillPath": "agent-skills/web-design/mesh-gradient-dark-blue-clean/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "microservices-patterns": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "67791fd7ab9cbc1fa08a9255e57e10f136a05356ec24db7ba830f291a23bebef",
+      "skillPath": "plugins/microservices-patterns/skills/microservices-patterns/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "ml-model-training": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "9a8d759e5f266a17ca128898b84abf194f4568e4baadd47b01c8dd16319d7290",
+      "skillPath": "plugins/ml-model-training/skills/ml-model-training/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "ml-pipeline-automation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "3fb0e08500ed244f8618a05a0d1886a41275167c49f159a73fee9bb2bc296491",
+      "skillPath": "plugins/ml-pipeline-automation/skills/ml-pipeline-automation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "mobile-app-debugging": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "215252f3c00449efede7392e34fceac378eabcf1eab11b131e39085cafbc43da",
+      "skillPath": "plugins/mobile-app-debugging/skills/mobile-app-debugging/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "mobile-app-testing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "2e507712dd2e7686524e7e1d2352b50e7cdb5aa718abb515f5b566a375daf1c1",
+      "skillPath": "plugins/mobile-app-testing/skills/mobile-app-testing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "mobile-first-design": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f585acb70cb5388824bb60f5f2c48b578e19f164c786acf60270d3ecd26c2c7e",
+      "skillPath": "plugins/mobile-first-design/skills/mobile-first-design/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "mobile-offline-support": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "6312feed355a28b2f4d66a2bf6a7369be2e41e9eedbbf49d1ff5e288d624b3e5",
+      "skillPath": "plugins/mobile-offline-support/skills/mobile-offline-support/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "model-deployment": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f68e0800cd1953513db192e68917e525b61c73f4b98084b41f34940675058084",
+      "skillPath": "plugins/model-deployment/skills/model-deployment/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "model-procedural-3d-cars": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d498f8186dc79eab03d9750f0cd513b58f1ba173a0437c2092f9aed63f6a8d08",
+      "skillPath": "agent-skills/game-development/model-procedural-3d-cars/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "model-threejs-control-icons": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4fdd4b09afe38b265324e07b55c95b4e36433a07e981168706c9ef9bcb213d85",
+      "skillPath": "agent-skills/3d/model-threejs-control-icons/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "modern-web-design": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "53699f8407228421027c32879e181a8257c9ce2fd2dc1f536fdbd668f724f0d0",
+      "skillPath": ".claude/skills/modern-web-design/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "moss-glass-controls": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "873d3d65845beb3e3e21df0cc247cebb2e5789c2a42be8b63ced2011394dc079",
+      "skillPath": "agent-skills/ui/moss-glass-controls/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "motion": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "540bfe5a35ab06ad34c2730875ee737e554be8b836dac17cce26cd543f4d2ac4",
+      "skillPath": "plugins/motion/skills/motion/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "motion-framer": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "2e05ad07a17ba0a77a65653e2e6994ca33e6e59cff0a3a09fcd45d6a4976a6ea",
+      "skillPath": ".claude/skills/motion-framer/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "multi-ai-consultant": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "b27793188206974cb5bdd6f38f4ce2eaff28a601b2b34fe4f7f102232c33435a",
+      "skillPath": "plugins/multi-ai-consultant/skills/multi-ai-consultant/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "mutation-testing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d8e84d48cf66523033ec725c1c1e717d4b81485efec8c18d3b32299a1956718e",
+      "skillPath": "plugins/mutation-testing/skills/mutation-testing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nano-banana-prompts": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "5727f61795386de064dae02e5a03743f1004b44c8021aa704fc75ad2cedbe9f2",
+      "skillPath": "plugins/nano-banana-prompts/skills/nano-banana-prompts/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "neoclassical-ledger-ui": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "56e2674532c6c826b5e7031dc08b9200cce5cf6a4bb314722da8ca731a02c230",
+      "skillPath": "agent-skills/web-design/neoclassical-ledger-ui/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "nested-container-clean-agency": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a75914843fe25c1c2371e29cfe679ba02db45a1dde7a60bc524de51101de6baa",
+      "skillPath": "agent-skills/web-design/nested-container-clean-agency/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "nested-container-frames": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "73930d035d20b47227cece78a8b72fb4954fb6123cd2e55a875d529a83739c2d",
+      "skillPath": "agent-skills/web-design/nested-container-frames/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "nextjs": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "5a1c4c83f69beba26ebc56dde7f52f52ef980d4a32bede1665ff486d1f05b201",
+      "skillPath": "plugins/nextjs/skills/nextjs/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "no-ai-design-slop": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9c83a9f3855b69dab04224cec2bfc821107d3f0d1da2f5584bdfc550807446b3",
+      "skillPath": "agent-skills/ui/no-ai-design-slop/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "number-details": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c95e9ad8d58a29f07179a8ff2c550780d2311be8f13a3258751c86d0783b5115",
+      "skillPath": "agent-skills/web-design/number-details/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "nuxt-content": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "cd83feed8413e8aaaab113f84db9c1dbe8561857884d9b4b066e7fc97f75eb38",
+      "skillPath": "plugins/nuxt-content/skills/nuxt-content/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-core": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "bbac4d4be82c6d3957a35ab8c59948d5f18e80f54b7e6340dd6b07b4cfd741fa",
+      "skillPath": "plugins/nuxt-v4/skills/nuxt-core/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-data": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "25d5cc40bd78c9740eed3c81327f239ded4057490fb2fd05911b504b57941f86",
+      "skillPath": "plugins/nuxt-v4/skills/nuxt-data/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-production": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "5222ddbcad50394cef69fe55cfffb2f4af3cc6f67ac44b0fcfa46429d2fe8c58",
+      "skillPath": "plugins/nuxt-v4/skills/nuxt-production/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-seo": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "cc8ce52a23d3e169809112bb49e776b23d4112f4b12fccbc4e57feb3f149944a",
+      "skillPath": "plugins/nuxt-seo/skills/nuxt-seo/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-server": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "f4ec576a10d14d6aa193233d270a6a8a819e4556e5d1b2728bb570d743ccbb53",
+      "skillPath": "plugins/nuxt-v4/skills/nuxt-server/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-studio": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "54a1e7710a1ab28f600c75de607122c543ac37664fa0c09949afb08742096615",
+      "skillPath": "plugins/nuxt-studio/skills/nuxt-studio/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "nuxt-ui-v4": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "66f6636411d2bc8a5170685019125eb453283ba83e5c1d79d1dcf10b8cdd06d4",
+      "skillPath": "plugins/nuxt-ui-v4/skills/nuxt-ui-v4/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "oauth-implementation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "58d480e2e5c76f3ec416eb39656760a85a412b08512a556d3800f750b4c6b02e",
+      "skillPath": "plugins/oauth-implementation/skills/oauth-implementation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "operational-enterprise-ai": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "08debb038f67346ccfb7eb99da1ab8d1ec02c6c8c58c024c504863fa4e1bc65e",
+      "skillPath": "agent-skills/web-design/operational-enterprise-ai/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "optimize-threejs-games": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "cd499511ccecb8bf60fe6832b14b371702a02511a7ff53b4ce31846852a088bf",
+      "skillPath": "agent-skills/game-development/optimize-threejs-games/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "optimize-web-animations": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6de055f884822f1117010d24e1e678f0cfd2d24e527abce0ea75bd34d3d48718",
+      "skillPath": "agent-skills/codex/optimize-web-animations/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "orange-clean-paper-saas": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "58b71d40ffc62780f5fc29e561d7befaf07c75814f66b36b7cc5298d03a02d5f",
+      "skillPath": "agent-skills/web-design/orange-clean-paper-saas/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "paint-ink-on-scroll": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "888ead0fdcf37ccbb74cc57d49b45e83b48e273275608e483e7c3200dec4aa9b",
+      "skillPath": "agent-skills/web-design/paint-ink-on-scroll/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "painted-product-showcase": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "44ecd03e9a9e4d7ea5eb0df6df622a97f6eea6beebd6ea75371f38ef1bb92fa1",
+      "skillPath": "agent-skills/web-design/painted-product-showcase/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "paper-cinder-transition": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "cd52e57cf680fc158b24120f59472279bafbb913b160fe372662bd5f618643c2",
+      "skillPath": "agent-skills/web-design/paper-cinder-transition/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "payment-gateway-integration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8ade73ddcc67feffe08b1e59dee1288a8598f3da18f856381bae7de100cc8b43",
+      "skillPath": "plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "perching-butterfly": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "97108a80eb30e6b41060cc1c53f4154ec048105a2a24e333b904d97f42d599be",
+      "skillPath": "agent-skills/3d/perching-butterfly/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "performance-profiling": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "bca6be4257e179d20b673bf11d96d4401d0465cba72d84e9838d544dec68b7ad",
+      "skillPath": "agent-skills/codex/performance-profiling/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "pinia-colada": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "759d5d8dc900d8b3beac60f2c1809735ac2958278638aef10e50a24bdf8cd152",
+      "skillPath": "plugins/pinia-colada/skills/pinia-colada/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "pinia-v3": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "72eff74492d29c48994efac3feb00593bc1ad74e95adc5e69e30545d05ebbfd2",
+      "skillPath": "plugins/pinia-v3/skills/pinia-v3/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "pixijs-2d": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "42de8dbd49fa5a43377230ad2297f49947de390df54ee03dae389cc92ebafb1d",
+      "skillPath": ".claude/skills/pixijs-2d/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "plan-interview": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "fae6f19e2dce89bd246ccd69e7107a6b489030e7fcbf74c8bc5d734c109cdc8d",
+      "skillPath": "plugins/plan-interview/skills/plan-interview/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "playcanvas-engine": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "f7dfb20517fb388cccce8f9da36f8892fa9af7f235013ab572cc1fa59d58851b",
+      "skillPath": ".claude/skills/playcanvas-engine/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "playwright": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "b5a4813c60592b3e76bf61be06a969658226548198463ea9e4ff3c60ec92ebf8",
+      "skillPath": "plugins/playwright/skills/playwright/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "pointer-trail-emitter": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b996881e00eaa2c83eb939c1d96df969d998db2097a26e0e4357c256a181d4f2",
+      "skillPath": "agent-skills/web-design/pointer-trail-emitter/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "pollen-pointer-trail": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f104bf94bb93d64785dd2e1d5348bc3dc384c13d64d287545eef17d81cda235d",
+      "skillPath": "agent-skills/web-design/pollen-pointer-trail/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "pricing-page": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f123c968b60c0bf3d666d3ae1e962d443421b38b0bf5ab408889b420c008a77a",
+      "skillPath": "agent-skills/web-design/pricing-page/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "product-proof-saas": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ffda677b84bc950eaa340460e3582365337add4a76bb455094e9e8682ad0dd8b",
+      "skillPath": "agent-skills/web-design/product-proof-saas/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "progressive-blur": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ab7a7e828421336bd2e6f231e6be5d5942c72bff213bebaeeeafe5d9246b81d3",
+      "skillPath": "agent-skills/web-design/progressive-blur/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "progressive-web-app": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "60841fe71b9bddd75aac3dc479d8248a9f5d57c23875f7eb7ab4e1abff5b9cc7",
+      "skillPath": "plugins/progressive-web-app/skills/progressive-web-app/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "project-scan-ui": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c98ec206a6b5d1d8a0cc8c33d88eb363efdd129297c4986a6fe172521ac7e293",
+      "skillPath": "agent-skills/web-design/project-scan-ui/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "project-surface-dot-grids": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "21fef61c45eae5547218b9ba29ed4f1b06431e20814a5efe84dd894e4761699b",
+      "skillPath": "agent-skills/procedural-film/project-surface-dot-grids/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "project-to-tutorial-film": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c2172b1818528902517b6ae06130444057b3aafbe21a223d9ac8beb9326b82cb",
+      "skillPath": "agent-skills/video-editing/project-to-tutorial-film/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "publish-project-to-github": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8574b45e65d39c5a4fb208484c4b398e8fff9ecdebc4b27b3d870f17dfc2cef3",
+      "skillPath": "agent-skills/codex/publish-project-to-github/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "push-notification-setup": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "8d80ec3487a5389d830186831b0de2a29f9da24580a9ea8d3f6d96de67f2a0e1",
+      "skillPath": "plugins/push-notification-setup/skills/push-notification-setup/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "rain-on-controls": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4d53803441e680bd77d57d57a74c3c9798548dcde8450ab8c9ccbc3d5b9eada0",
+      "skillPath": "agent-skills/web-design/rain-on-controls/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "react-best-practices": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "697a7db18407e89a8559ecc2edb645e71764020b6b78a81afcba2110d6c42574",
+      "skillPath": "plugins/react-best-practices/skills/react-best-practices/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "react-bits": {
+      "commit": "d02e4b346b9297c411235cb564b3b6179bff44b6",
+      "computedHash": "5f175665b574117d6402cd973368ef7f293ec5d0a63efc799123c68f78d37c76",
+      "skillPath": "react-bits/SKILL.md",
+      "source": "Philotheephilix/reactbits.dev-skill",
+      "sourceType": "github"
+    },
+    "react-composition-patterns": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "6f46442e977798d570cbc0d3fde4488c70827ee86fcf7babd8f8f6b1845e3ede",
+      "skillPath": "plugins/react-composition-patterns/skills/react-composition-patterns/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "react-hook-form-zod": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "06212342770d7a06c12c7ec404bcb4d308c2c66c3b69a1fcb8668322918bdf04",
+      "skillPath": "plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "react-native-skills": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d1219d8208a35d0179a97e303943e4857f2ea934978b8a4f904e990972174271",
+      "skillPath": "plugins/react-native-skills/skills/react-native-skills/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "react-spring-physics": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "62fefe6d8415029918493525a1ae26eefcb581a7e6a50a7d0cfc0049383f6f33",
+      "skillPath": ".claude/skills/react-spring-physics/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "react-three-fiber": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "b459a2f891d1d93032e6c69a11f9bced82a27044ee89122f540fdb9de39d900e",
+      "skillPath": ".claude/skills/react-three-fiber/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "recommendation-engine": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c039203a35ab8b121089fc7c7f19e3da2fbad557842f33a2122275dedfef0d8d",
+      "skillPath": "plugins/recommendation-engine/skills/recommendation-engine/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "recommendation-system": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c9922801fee610ed05b6e34bb1e6155e02ebe5cf0c9152de4d25a2d221b22f79",
+      "skillPath": "plugins/recommendation-system/skills/recommendation-system/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "refract-liquid-glass": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f12a202404c3daa6112ad26875b4dfd3a8f8d2395940463203e26fb803cb5b21",
+      "skillPath": "agent-skills/ui/refract-liquid-glass/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "refract-rain-glass": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7cb04f104a2b569bc66eaab08a50db761aebab7aee1b5882df255652235c45a6",
+      "skillPath": "agent-skills/web-design/refract-rain-glass/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "release-threeui-demo": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "318a8af45475fe81bc7156d557c2727557ac5ecf6bb3d17d4d8aeceaad1cb2c4",
+      "skillPath": "agent-skills/workflow/release-threeui-demo/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "relight-painted-surfaces": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "04a49bc19129d19633099ba2fa2625af3df9de53737db88c319d1db5e161c214",
+      "skillPath": "agent-skills/3d/relight-painted-surfaces/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "relight-windblown-portraits": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "05639152c6175a6ab5390842ccea1e685a969feb505121486bc3f2821c336975",
+      "skillPath": "agent-skills/web-design/relight-windblown-portraits/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "remotion-cinematic-product-video": {
+      "commit": "eb33041592ebf9ce4136fb3afbcba97beba4940b",
+      "computedHash": "e827fd233f8021c3e02387ec4381f092a57063f6d9c8dd6a427e824806727bdb",
+      "skillPath": "SKILL.md",
+      "source": "Vibha-Ramprakash/remotion-cinematic-skill",
+      "sourceType": "github"
+    },
+    "render-depth-snow": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3d9fb9b3bf60465c520554f68d095a482cad84ce23a04098a037977e29246166",
+      "skillPath": "agent-skills/web-design/render-depth-snow/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "render-eyewear-and-lens-distortion": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c285607685a4b4dc6ca7c7bdc1e3dc579f8cb11b93cd28abb589b37cfa951797",
+      "skillPath": "agent-skills/procedural-film/render-eyewear-and-lens-distortion/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "responsive-web-design": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "ef63946e2d24c5d283ece98bcc840e9dc7fab5c37f0f9f7b788d73fcfaa0632d",
+      "skillPath": "plugins/responsive-web-design/skills/responsive-web-design/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "rest-api-design": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a4d2da8fcefe2e0fa9392b9cb4897e85f67d9cc15624926cb03d5ef016c0a86b",
+      "skillPath": "plugins/rest-api-design/skills/rest-api-design/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "reveal-hover-effect": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "8a6e95df538dacadef734d650189040dac52a7373fcaecbf78c0a8725830ab5a",
+      "skillPath": "agent-skills/web-design/reveal-hover-effect/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "reveal-ink-on-hover": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "dc13b414dfbc4ebb3fd2fd1ad2194780fbb8353f0d4d43eaeefb29cf70538a7e",
+      "skillPath": "agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "ride-particles-and-clouds": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "2822a79ae793a88bb8c30ca92148c6cecb32459a72c1a94cba718ad13d190259",
+      "skillPath": "agent-skills/3d/ride-particles-and-clouds/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "rig-modular-characters": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "75c97d302fb730f2d50fa96b72f2df9f923f242f3098a55e17fb3c6a2a7dd2b6",
+      "skillPath": "agent-skills/3d/rig-modular-characters/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "rive-interactive": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "209caf217ba29fc4dce30abdf1b71252ea4781040bdf17d9121923adf759eb2f",
+      "skillPath": ".claude/skills/rive-interactive/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "room-short-9x16": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "bade4e6280944ba599ab954a69f487b04509b25bc620ebed834e78958cd4f721",
+      "skillPath": "agent-skills/video-editing/room-short-9x16/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "root-cause-tracing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "ec532eeacd29046a3611e0b2b0e7226b68a52d131892b114acfec998cf4f4808",
+      "skillPath": "plugins/root-cause-tracing/skills/root-cause-tracing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "scroll-fisheye-dolly-zoom": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9497dab13c0c4433dad00a75d357784dbe0b0c7960e32712a172d4dd36dbffa4",
+      "skillPath": "agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "scroll-mesh-survey": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a33a12953c7e04a560fc9fd56e7ca83b88067b58e377a8a4d73afce5c78f9bbd",
+      "skillPath": "agent-skills/web-design/scroll-mesh-survey/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "scroll-progress-timeline": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "655b5642928dcea84c0af82451d3529deeab98bcd9fba060932f2cd2929402d2",
+      "skillPath": "agent-skills/web-design/scroll-progress-timeline/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "scroll-reveal-libraries": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "8a4c8747b4b0181fff11c365150bdcb2ee68b68673761046b768e2f6877fec87",
+      "skillPath": ".claude/skills/scroll-reveal-libraries/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "scroll-scrubbed-object-handoff": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "e3dfff29594e8fe2485b72490dc158f907297805f318d4dfd6c55a9591e2aed5",
+      "skillPath": "agent-skills/web-design/scroll-scrubbed-object-handoff/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "scroll-scrubbed-visual-sequence": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "59f4790741896332dbf7580d65c19bc53d31dd1ffc093162d00efc04fc3222a2",
+      "skillPath": "agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "scroll-scrubbed-word-reveal": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4224ffc3710eaf188c49dc578746bd76e2a8e024bc1994ab2ddc45b795069180",
+      "skillPath": "agent-skills/web-design/scroll-scrubbed-word-reveal/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "scroll-world-storytelling": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6587379aa49ae8972bba02f10e3091b191c953f22ff77c6ff792e06aa0aac8dd",
+      "skillPath": "agent-skills/web-design/scroll-world-storytelling/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "security-headers-configuration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c45a6a31f62b3628c36a4fe88ee6ce3d40989b70063a25598772c696672e1701",
+      "skillPath": "plugins/security-headers-configuration/skills/security-headers-configuration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "segmented-field-menu": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f4751aace9c81cba3420de20412f6b3e925215fe07578c71d669e46e4e9081ce",
+      "skillPath": "agent-skills/ui/segmented-field-menu/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "seo-keyword-cluster-builder": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "0d7ab3841d3297c6836025fda4bab828bf7fc1a945efc048a6c69f0f42080410",
+      "skillPath": "plugins/seo-keyword-cluster-builder/skills/seo-keyword-cluster-builder/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "seo-optimizer": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "4d98d196c8f60d6ccf7ed1e5fc3a385e1f2d0cc82d0440011b012bc9e805e795",
+      "skillPath": "plugins/seo-optimizer/skills/seo-optimizer/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "sequential-thinking": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "09502c772180105bf70aa36afcff9882c1bc8c1fb40e96bc84a91c687b4835c5",
+      "skillPath": "plugins/sequential-thinking/skills/sequential-thinking/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "session-management": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "3ab8cad40446a399aa195b1748403e8c726c749c21562b1398b3f6d34406f70a",
+      "skillPath": "plugins/session-management/skills/session-management/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "shadcn-vue": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "144c372c347a65166dd23151433db00908205e8a141b0729e57b20260f86aec4",
+      "skillPath": "plugins/shadcn-vue/skills/shadcn-vue/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "shade-glass-button-press": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "5a1a77e38639b047a82c55facf7e68a513040c2fe1d491a4df6ec14b9bd0b77e",
+      "skillPath": "agent-skills/ui/shade-glass-button-press/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "shaders-cursor-ripples": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "93eb795a2a03926a1cf7d9db1c8540a58f5bebab7d01ace675d89d5d98267ca7",
+      "skillPath": "agent-skills/web-design/shaders-cursor-ripples/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "ship-web-games": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "356de856369d398d6d39a575d5b60f0a008bc5fd655e607a66600693f1b9db63",
+      "skillPath": "agent-skills/game-development/ship-web-games/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "short-release": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "bb87f526f8276124a1ec9d6e9180c6b3bebf0243784f87a1cb77c690b48a7004",
+      "skillPath": "agent-skills/video-editing/short-release/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "short-twin-camera": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "9bb40571fe097fd51e91f3d67870d52840e28abf4c3d5ae130c442f29cab44f2",
+      "skillPath": "agent-skills/video-editing/short-twin-camera/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "site-3d-game-structures": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ea07cdbe562a4033617e5b1536a34a7b782cc5ecbdaeca63f2ba1b0b9056f3a3",
+      "skillPath": "agent-skills/game-development/site-3d-game-structures/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "skeuomorphic-ui": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "ff9664d2a665cb426cd8367941586c41fca6ef8537a5a414bf46ff6aa6202148",
+      "skillPath": "agent-skills/web-design/skeuomorphic-ui/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "skill-creator": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "9c453c813ef56e0be002d94fcfb66acf9786ddd5cfbdfd1958d4dc343b9b7d85",
+      "skillPath": ".claude/skills/skill-creator/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "solar-duotone-bold": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "4cbf6271b7c91f6600b703f64b80baab5a9d6334a6e83dffdd54db50b8c672ca",
+      "skillPath": "agent-skills/web-design/solar-duotone-bold/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "spline-interactive": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "3b76bd078d732b911e7bccfe96dd3f0a965440fab3cda5a14ce643b0f54d2f47",
+      "skillPath": ".claude/skills/spline-interactive/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "split-layout-technical": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "a608838d23d1fdcac356012851f2ea0b201b8878caec0e2a0e2d3b42f0085cf8",
+      "skillPath": "agent-skills/web-design/split-layout-technical/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "sponsored-tutorial-film": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c4eb4f239cec4b0bd9721a3ad5d206db913ebaa7b3bc9738af81dbc2eaf1d5d1",
+      "skillPath": "agent-skills/video-editing/sponsored-tutorial-film/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "staggered-word-reveal": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "59f6f7a10c3fd22c4f1b0373b9b7ea1b1eb0ac6cdd94c790bd188ad8da820f92",
+      "skillPath": "agent-skills/web-design/staggered-word-reveal/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "stitched-full-page-capture": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "831d896090f1db3c33faf61703a9c79cd2de2361ce35359898e5e2c9f2ba3830",
+      "skillPath": "agent-skills/codex/stitched-full-page-capture/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "substance-3d-texturing": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "7d70efa36425994696221471aef2cfad0540d93bc6aa2bab7fa525715d27befe",
+      "skillPath": ".claude/skills/substance-3d-texturing/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "sylva-field-guide-layout": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "22f0d7df30d7d8df3a2c89c534bf9c2165da8258b137008276a2b047017a83e4",
+      "skillPath": "agent-skills/web-design/sylva-field-guide-layout/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "systematic-debugging": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "29f08a7f4730c8dadf2cc7d1e9d2d13d71171014cf1a9933789c2a454907a271",
+      "skillPath": "plugins/systematic-debugging/skills/systematic-debugging/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tailwind-v4-shadcn": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c7432deb64737b2c3294c771fccff92bc0b7849247a6132581ade27ef4800445",
+      "skillPath": "plugins/tailwind-v4-shadcn/skills/tailwind-v4-shadcn/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tailwindcss": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3d88cb4084ed8554fcf64004804c46318fcda3fdcc411f28e7f036bdc4707aff",
+      "skillPath": "agent-skills/web-design/tailwindcss/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "tanstack-ai": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "19be25a7f41d204c17cd7c29b8c4bf98782f51395254e2d9c6c15fa7fac75240",
+      "skillPath": "plugins/tanstack-ai/skills/tanstack-ai/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tanstack-query": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "bc8fb06a2c923b2da0326f35123e3852258af6b53cbf8a7aef87e216ba60d49f",
+      "skillPath": "plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tanstack-router": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "522947de6c862954f6464857999a2d7ecc2e638059ebbeb3e43927a9aa2ecbdb",
+      "skillPath": "plugins/tanstack-router/skills/tanstack-router/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tanstack-start": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "7cd3bf5c0d0bcc6e75fe2f24eb1996ec15924f3e5dfa1c49e418d6847b380576",
+      "skillPath": "plugins/tanstack-start/skills/tanstack-start/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tanstack-table": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "d316da1a2580d9f785e0974a529c15ceff92ec653fd0d6d52b24bbea065d224a",
+      "skillPath": "plugins/tanstack-table/skills/tanstack-table/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tech-debt": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "9acff3d6bf69367772bd52889ec022db37dda3b6e4c8b46883840ed8263477d2",
+      "skillPath": "plugins/tech-debt/skills/tech-debt/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "tech-green-dark-mode-modern": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "0b12564f4f9aafb853f89179d4c01a11e1b7e0feb93bbf78b9a4d3dd3748d866",
+      "skillPath": "agent-skills/web-design/tech-green-dark-mode-modern/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "technical-specification": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "1712a917b85e629205acbf94146d86be1e151d631b9e3c62f40c078118ef5de7",
+      "skillPath": "plugins/technical-specification/skills/technical-specification/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "technical-wireframe-info-layout": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f0dc4aa86ab05fff5529cca7d5e38cfe707640f09d074c2159eb59dec6671913",
+      "skillPath": "agent-skills/web-design/technical-wireframe-info-layout/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "test-playable-web-games": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "60509138b102acbc8cac4ebe23458f8a673fbb5deeeb9c75176cd3bd689a5c90",
+      "skillPath": "agent-skills/game-development/test-playable-web-games/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "test-quality-analysis": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "3222389eb9e1aa23c5d447eb4c4135d77fdb1be04553a5a3315a241d6f2dfe5e",
+      "skillPath": "plugins/test-quality-analysis/skills/test-quality-analysis/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "texture-3d-game-landscapes": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "28ad338fbf7f6be8d508bbcc22b98d1afdd51e65f1c33961d7124300bee44f0b",
+      "skillPath": "agent-skills/game-development/texture-3d-game-landscapes/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "thesys-generative-ui": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "76b876dc68c5c7d3be9b01dbf0b25164f5bae6d7396785a059633c5029363ab4",
+      "skillPath": "plugins/thesys-generative-ui/skills/thesys-generative-ui/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "thinking-orbs": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "92eb92859f5ad9f40bd7d33ace6be3bbd2b34f6dee63774a5de20796eb8e77d9",
+      "skillPath": "agent-skills/web-design/thinking-orbs/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "threejs": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "244a4d8c672a50dd76537d363c20120369153f63951549c748264b1114286ec3",
+      "skillPath": "agent-skills/web-design/threejs/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "threejs-landscape": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f17fee15a6d840feed5cc71664f3bc47ff6e37050575f405ba8adc07fc183403",
+      "skillPath": "agent-skills/web-design/threejs-landscape/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "threejs-towers": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "459d5838b1c5c3e3b1e056f3cea3ef375e0833d45246d0f4c74aaf11c727a63e",
+      "skillPath": "agent-skills/web-design/threejs-towers/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "threejs-weather": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3568c30408c957fd832554f9a5debab5c86920b29220bbe45f92d7fda66a3aa7",
+      "skillPath": "agent-skills/web-design/threejs-weather/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "threejs-webgl": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "30fd8428b0c7eff6a725a42a9aee9c39e3c319cd95f2557a1bbbe8ade1baefb3",
+      "skillPath": ".claude/skills/threejs-webgl/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "tiktok-post": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "62ebfad8f9d05e4e04852347ac722ce0e6d05549e24c970692f6f8dda222666f",
+      "skillPath": "agent-skills/video-editing/tiktok-post/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "tune-enemy-ai": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "44afea4bb9a87a1b346d8e82f0df57e08028669a26c435839926903449c26e03",
+      "skillPath": "agent-skills/game-development/tune-enemy-ai/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "turborepo": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "99127619258a0eb5cb89db881522ec5cd098144cc2c553245900b783a89b3546",
+      "skillPath": "plugins/turborepo/skills/turborepo/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "typescript-migration": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "644ca788495b64964b3f6c30e5328ade782372b6c0e73dfbe449058bc43e821c",
+      "skillPath": "plugins/typescript-migration/skills/typescript-migration/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
+      "computedHash": "8d403d1d53310c6d3066e2395a1a2598c83855cafc6f3b61d56308bfb6d30e0e",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
+    "ultracite": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e4bde43861f1bbae3b1ca491e2029e3f365ea9cbe9ad397e89cbfadcc085295e",
+      "skillPath": "plugins/ultracite/skills/ultracite/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "unicorn-studio": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f0488d3d20a5430fb9d93d04d0628a4f3f595cac318d397cd94439c743e48d0d",
+      "skillPath": "agent-skills/web-design/unicorn-studio/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "unknowns-discovery": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "c9a9a04947a9cb28a7658411209fd76a2c0cbb5963818f865d53f5e55b7b122a",
+      "skillPath": "plugins/unknowns-discovery/skills/unknowns-discovery/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "unsplash-asset-images": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "c51ece302c3bd6b92423b619689147a82d7a11e5f50ee29d80e39df07fb8c5d3",
+      "skillPath": "agent-skills/media/unsplash-asset-images/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "url-to-motion-design": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "679e9aa82d6c0f88cef8503879601db4158f561c2650c0c35ea7c4afd82cc7de",
+      "skillPath": "agent-skills/media/url-to-motion-design/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "vantajs": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "f3d3120d5dcf9688a9dcfa9d205985908829e6511e2b022a607a89db1376f379",
+      "skillPath": "agent-skills/web-design/vantajs/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "video-to-superprompt": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "7e1ef04a41f679010740b83146c01b590de922d4a5a63f0c4d7d6d84bf14f4c0",
+      "skillPath": "agent-skills/codex/video-to-superprompt/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "vitest-testing": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "aae4585c3a86fce86b45175c82551d343e44264246e1a660b5ca890307a4ee4b",
+      "skillPath": "plugins/vitest-testing/skills/vitest-testing/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "vulnerability-scanning": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "fd70397f4dc31fa38269a705cc5627bd361f4b206815335dd9f4016621f3fb6c",
+      "skillPath": "plugins/vulnerability-scanning/skills/vulnerability-scanning/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "web-performance-audit": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "b12eea70bb9a1387dd700e41a689a3ed7b2bc0e6b4cdb75237754c75623afc53",
+      "skillPath": "plugins/web-performance-audit/skills/web-performance-audit/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "web-performance-optimization": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "77921a0e0e9b843c4e052d3f6f1434b12d0a967b3e36563f7011f36d3c4ef7c8",
+      "skillPath": "plugins/web-performance-optimization/skills/web-performance-optimization/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "web-technique-to-skill": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "3e2951dcafdcac252d8f3ce60369066b830ca97849e9f50ba679af230a136ae0",
+      "skillPath": "agent-skills/codex/web-technique-to-skill/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "web3d-integration-patterns": {
+      "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "computedHash": "7955433c872ee18a3deebec879aa79d1057a660fc2f9a78fa9ca0f6e002cbef7",
+      "skillPath": ".claude/skills/web3d-integration-patterns/SKILL.md",
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "webgl-3d-object": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6323109055f8a5eb302d31a29b814ebce529e152be3c3013ae3f00a080d5ca87",
+      "skillPath": "agent-skills/web-design/webgl-3d-object/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "webgl-landing-steering": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b59330d93b3d1dd8492c599c2e8218c51c3ab17ddcc068a14b0019d43292106e",
+      "skillPath": "agent-skills/web-design/webgl-landing-steering/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "webgl-laser": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "b16f8830ec46ecf7340b1a25ca1ca1f33b51843296ef35da1298047e94678031",
+      "skillPath": "agent-skills/web-design/webgl-laser/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "websocket-implementation": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "a1d6cdd59ad1d50dec3951b4e466e2500cf55bf5cf5df8840afa669d56f02b9a",
+      "skillPath": "plugins/websocket-implementation/skills/websocket-implementation/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-backend-dev": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "4be9d3c2163b4c955cd65cf6ef12041ef5d7cbc5afd53ba2d279d5df227ac98b",
+      "skillPath": "plugins/woocommerce-backend-dev/skills/woocommerce-backend-dev/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-code-review": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "da823f336c7adc3f143f54d162a4da9ccef412cc172428e364360912e8f13348",
+      "skillPath": "plugins/woocommerce-code-review/skills/woocommerce-code-review/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-copy-guidelines": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e2438b2ae29fa4aad7106b95c59e4b426261f780af39fafc3c049ec0ecfda3a5",
+      "skillPath": "plugins/woocommerce-copy-guidelines/skills/woocommerce-copy-guidelines/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "woocommerce-dev-cycle": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "358724189eb80ff54ca7ded2a16dac84a0e87804b70f3ca37534c8f06faee58a",
+      "skillPath": "plugins/woocommerce-dev-cycle/skills/woocommerce-dev-cycle/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "woodland-chapter-cameras": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "6c50edcc9a0166a90e363fe90662a12ad580c552ecd0d843b9ff05a19207a0ce",
+      "skillPath": "agent-skills/3d/woodland-chapter-cameras/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "wordpress-plugin-core": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "e2022a5a74aca4bf6956daf893731a9a5e11f9cc1a66602423fb912426dc20f1",
+      "skillPath": "plugins/wordpress-plugin-core/skills/wordpress-plugin-core/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "workflow-progress-screenshots": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "cc63200e4ac9d8bd403a1f0bb72a1f27320e0853ecc363f5ed222bbe6ff9ed70",
+      "skillPath": "agent-skills/workflow/workflow-progress-screenshots/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "workflow-score-to-target": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "d6e0c78843f8bfa0eb43a9106c0a19bfe3a78850b75b0ff670839a105733e402",
+      "skillPath": "agent-skills/workflow/workflow-score-to-target/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "workflow-ship-change": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "12e048ef023fb56d619a36688310dde86c96f926c9fd6d3252516bbc35f22889",
+      "skillPath": "agent-skills/workflow/workflow-ship-change/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "workflow-threads-manager": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "2c2e219241d83dbf8216c561f41293473d48bdd67d4484a1ceb21f1956275061",
+      "skillPath": "agent-skills/workflow/workflow-threads-manager/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "write-like-meng-on-x": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "94a4e7d27bf152fc2a58dbd4220d5cfa953aa343eecf86776061d90d3e64c36e",
+      "skillPath": "agent-skills/codex/write-like-meng-on-x/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "x-bookmark-quote-posts": {
+      "commit": "2f8cb46167bec49ee3c4a6ca37972fc065b6b47e",
+      "computedHash": "1f10bbad5cd84e162b72b9ba5195f606d60cde7efd7a02c550d00b218fe1d646",
+      "skillPath": "agent-skills/codex/x-bookmark-quote-posts/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "xss-prevention": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "574375addcc930e4cb26f967f713cfdc13c5c8a0f79cd1f0f4eac3468579493d",
+      "skillPath": "plugins/xss-prevention/skills/xss-prevention/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "zod": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "960ea133a16ebc0294497b3b2009ad83b118d6f6bdf7429cce249f816614a382",
+      "skillPath": "plugins/zod/skills/zod/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    },
+    "zustand-state-management": {
+      "commit": "14966c3024f48eea0386eb970b230ea0f4bebd33",
+      "computedHash": "5e4f472d17c95cf7e91614167c891a679386bde48014c20a83994685fc355918",
+      "skillPath": "plugins/zustand-state-management/skills/zustand-state-management/SKILL.md",
+      "source": "secondsky/claude-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
