@@ -1,2 +1,3 @@
 # WOOSTAY
-Coretex Stay Sample Projectt
+Coretex Stay Sample Project
+
